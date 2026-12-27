@@ -1,0 +1,10 @@
+[theme]
+base = "light"
+primaryColor = "#257de0"
+
+[server]
+# Local use only. The app has no login.
+address = "127.0.0.1"
+
+[browser]
+gatherUsageStats = false

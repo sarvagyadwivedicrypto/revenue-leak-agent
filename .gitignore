@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+
+# Secrets
+.env
+private/
+
+# Python and Jupyter leftovers
+__pycache__/
+.ipynb_checkpoints/
+
+# Archives
+*.zip
+
+# Created when the app runs
+*.db
+.pytest_cache/
+
+# Editor and assistant settings for this computer
+.claude/
+.vscode/
