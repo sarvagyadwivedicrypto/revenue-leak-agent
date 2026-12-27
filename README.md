@@ -6,11 +6,15 @@
 
 **Finds shops that are quietly buying less, looks for a likely reason, and drafts a message for the salesman to approve.** Built for small distributors, who rarely notice until the customer is gone. It never sends anything by itself.
 
-[![Demo of the app](docs/demo.gif)](docs/demo.mp4)
+![Demo of the app](docs/demo.gif)
 
-**[▶ Watch the 90-second explainer video](docs/demo.mp4)** (with captions and a computer-generated voice)
+**Contents:** [Video](#explainer-video) · [What it does](#what-it-does) · [Quick start](#quick-start) · [How well it works](#how-well-it-works) · [How the detector works](#how-the-detector-works) · [AI investigation](#optional-let-an-ai-model-investigate) · [Project layout](#project-layout) · [Limits](#limits) · [Data](#data) · [License](#license)
 
-**Contents:** [What it does](#what-it-does) · [Quick start](#quick-start) · [How well it works](#how-well-it-works) · [How the detector works](#how-the-detector-works) · [AI investigation](#optional-let-an-ai-model-investigate) · [Project layout](#project-layout) · [Limits](#limits) · [Data](#data) · [License](#license)
+## Explainer video
+
+90 seconds, with captions and a computer-generated voice.
+
+https://github.com/user-attachments/assets/588f5e4d-d7ff-4932-9452-d8fb0ba8a4aa
 
 ## What it does
 
